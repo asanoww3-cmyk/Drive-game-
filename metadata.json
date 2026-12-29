@@ -1,0 +1,6 @@
+{
+  "name": "Shuto Midnight — Токио Шашки 3D",
+  "description": "Вертикальный 3D-симулятор шашек по ночному Токио с Instancing, PBR-текстурами, Planar Reflections, Bloom, Volumetric Light и Color Grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
