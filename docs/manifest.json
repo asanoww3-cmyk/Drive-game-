@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Shuto Midnight — Токио Шашки 3D",
+  "short_name": "Shuto C1",
+  "description": "Вертикальный 3D-симулятор шашек по ночному Токио с 3D-гаражом, PBR-текстурами, Planar Reflections, Bloom и Volumetric Light.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "theme_color": "#07090f",
+  "background_color": "#07090f",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
